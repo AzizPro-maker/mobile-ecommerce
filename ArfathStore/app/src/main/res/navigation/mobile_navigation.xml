@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_awal">
+
+    
+
+    <fragment
+        android:id="@+id/nav_awal"
+        android:name="com.example.arfathstore.ui.awal.AwalFragment"
+        android:label="@string/title_awal"
+        tools:layout="@layout/fragment_awal" />
+
+    <fragment
+        android:id="@+id/nav_products"
+        android:name="com.example.arfathstore.ui.product.ProductsFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_products" />
+
+    <fragment
+        android:id="@+id/nav_cart"
+        android:name="com.example.arfathstore.ui.cart.CartFragment"
+        android:label="@string/title_dashboard"
+        tools:layout="@layout/fragment_cart" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.example.arfathstore.ui.profile.ProfileFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

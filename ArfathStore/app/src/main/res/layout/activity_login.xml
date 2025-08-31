@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#f9f9f9">
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="104dp"
+        android:layout_height="93dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="3dp"
+        android:src="@drawable/logo_arfath_bg" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Arfath Store"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#2c3e50"
+        android:layout_marginBottom="40dp"/>
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:padding="14dp"
+        android:background="#ffffff"
+        android:textColor="#666666"
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:padding="14dp"
+        android:background="#ffffff"
+        android:textColor="#666666"
+        android:textSize="16sp" />
+    <TextView
+        android:id="@+id/tvLupaPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lupa Password?"
+        android:textColor="#3498db"
+        android:layout_marginTop="16dp"
+        android:clickable="true"
+        android:textSize="14sp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:padding="16dp"
+        android:textSize="18sp"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#ffffff"
+        android:elevation="4dp"/>
+
+
+    <TextView
+        android:id="@+id/tvGuestLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Masuk sebagai Guest"
+        android:textAlignment="center"
+        android:textColor="#3498db"
+        android:layout_marginTop="16dp"
+        android:clickable="true"
+        android:textSize="16sp"/>
+    <TextView
+        android:id="@+id/tvRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Belum punya akun? Buat akun baru"
+        android:textAlignment="center"
+        android:textColor="#3498db"
+        android:layout_marginTop="24dp"
+        android:clickable="true"
+        android:textSize="16sp"/>
+</LinearLayout>

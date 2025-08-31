@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ArfathStore</string>
+
+    <string name="title_home">Produk</string>
+    <string name="title_dashboard">Keranjang</string>
+    <string name="title_notifications">Profil</string>
+    <string name="title_awal">Home</string>
+</resources>
